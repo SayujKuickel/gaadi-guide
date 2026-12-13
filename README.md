@@ -1,45 +1,47 @@
-# Welcome!
+# Gaadi Guide
 
-Welcome to the Gaadi Guide project! This application aims to provide a clear and interactive map of various bus routes across Kathmandu, Nepal. I am building this app to solve the lack of centralized, easily accessible route information.
+An interactive public transit route planner and mapping platform for Kathmandu Valley, Nepal. Built to solve the lack of centralized, accessible bus route, stop, schedule, and fare data across the valley.
 
-This project is being actively developed and you can see the full feature list I plan to add in the [Notion page](https://www.notion.so/2002054224e68038b8f1dd5e64f0a636?v=2002054224e681548951000c5b4845fc).
+**Live:** [gaadiguide.sayuj.com.np](https://gaadiguide.sayuj.com.np/)
 
-Check out the demo [here](https://gaadiguide.sayuj.com.np/).
+[![Gaadi Guide Logo](https://gaadiguide.sayuj.com.np/assets/logo.svg)](https://gaadiguide.sayuj.com.np/)
 
-## Key Features
+---
+### Bus Stops & Routes
+Explore all bus routes and stops across the Kathmandu Valley through an interactive map interface.
 
-- Interactive map with real-time route visualization
-- Search and filter bus routes easily
-- View all stops along a selected route
-- Jump to a specific stop location on the map
-- Mobile-friendly layout for on-the-go navigation
-- Designed for both locals and tourists
+![Homepage](/images/homepage.webp)
 
-## Developed By
+### Detailed Route Breakdown
+Inspect full route paths, stop sequences, schedules, and fare details.
 
-This project was developed by [Sayuj Kuickel](https://sayuj.com.np/). I'm passionate about solving real-world problems using web technologies and making public transport more navigable for everyone.
+![Route Details 1](/images/route-1.webp)
 
-## Contributors
+![Route Details 2](/images/route-2.webp)
 
-Contributors and sources that have supported this project:
+### Stop-to-Stop Navigation
+Click any stop directly on the map or search via the form to find routes and plan trips anywhere in the valley.
 
-- [@SayujKuickel](https://github.com/SayujKuickel) – Project author and core developer
-- [View All Contributors](https://gaadiguide.sayuj.com.np/about)
+![Search Popover in Map](/images/search-popover.webp)
 
-## Want to Help?
+![Search via Form](/images/search-form.webp)
 
-Contributions, ideas, and feedback are very welcome! Whether you're a developer, a designer, or just someone familiar with Kathmandu's transport system, your help can make this app better for everyone. You can reach out via the [contact form](https://gaadiguide.sayuj.com.np/contact) or explore the project on [GitHub](https://github.com/SayujKuickel/gaadi-guide).
+### Routes by Operator
+Filter and browse transit routes grouped by specific bus operators (such as Sajha Yatayat).
 
-## Tech Stack
+![All Bus Operators](/images/operators.webp)
 
-This project is being built on React with the following tools and libraries
+![Routes by Sajha Yatayat](/images/routes-by-sajha-yatayat.webp)
 
-- React Vite with Tailwind
-- React Leaflet
-- React Routing Machine [(OSRM)](https://www.liedman.net/leaflet-routing-machine/)
-- Hosted on Vercel
+
+## Collaboration
+
+Open to collaboration, data contributions, and technical feedback. For repository access or inquiries, reach out at **[hey@sayuj.com.np](mailto:hey@sayuj.com.np)**.
+
+## Author
+
+**[Sayuj Kuickel](https://sayuj.com.np/)**
 
 ## License
 
-This project is licensed under the [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License](https://creativecommons.org/licenses/by-nc-nd/4.0/).
-See [LICENSE](./LICENSE.md) for details.
+Copyright (c) 2024–2026 Sayuj Kuickel. All Rights Reserved.
